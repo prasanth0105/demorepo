@@ -810,7 +810,7 @@
             </nav>
             
             <div class="search-bar">
-                <input type="text" placeholder="Search products...">
+                <id><input type="text" placeholder="Search products..."></id>
                 <button type="submit"><i class="fas fa-search"></i></button>
             </div>
             
